@@ -1,6 +1,33 @@
-# My Data Science Portfolio
+# Elfrida Wong Ho I · Data Science Portfolio
 
-Welcome to my data science portfolio! I am learning to use Python and data visualization to explore patterns in data and communicate findings clearly.
+I study data science at the University of Macau. In our housing project I worked on interpreting property price measures, documenting the team's work and presenting the findings. My portfolio brings together Python analysis, visual comparisons and explanations of statistical indicators.
+
+## Macao housing prices after the 2018 peak
+
+**Research question.** How far did the overall residential price index fall, and did existing and pre-sale units peak together?
+
+![Overall Macao residential price index, March 2017 through September 2026](images/overall.png)
+
+The overall index fell from 270.7 in the window ending July 2018 to 183.3 in September 2026. The difference of 87.4 index points represents a **32.3% decline** from the peak. Source: Macao Statistics and Census Service, 2011 = 100.
+
+![Existing and pre-sale unit indices in Macao](images/segments.png)
+
+Existing units peaked in September 2018. The pre-sale series reached its maximum in February 2022. Both dates refer to the end of a three-month window. Adjacent readings overlap, and these aggregate measures cannot tell us how much any particular home sold for.
+
+**Project status.** Completed for CISC7204, Class M, Team 03. My personal focus was housing-market visualization and interpretation. The team also explored district activity and evaluated forecasts.
+
+[Read the analysis, reproduce both charts and inspect the data](https://github.com/ElfridaMC642/Data-Science-Project/tree/main/Semester-Project) · [Watch my technical demo](https://youtu.be/lOLNZbzQVbA)
+
+## Assignment portfolio
+
+### Assignment 01
+
+From used-car and laptop pricing to model evaluation. [Explore the notebooks and supporting data](https://github.com/ElfridaMC642/CISC7204-MC64268-2026GitHub/tree/main/Assignment-01).
+
+### Assignment 02
+
+From exploratory charts to interactive maps and Dash applications. [Explore the visualizations, code and outputs](https://github.com/ElfridaMC642/CISC7204-MC64268-2026GitHub/tree/main/Assignment-02).
+
 
 ## Featured Project: Education, Salary, and Working Hours Analysis
 
@@ -46,4 +73,5 @@ Education groups are represented unevenly in the dataset. The violin plots help 
 ## Next Steps
 
 I plan to improve the clarity of visualization labels, explore further summary statistics, and practice making analytical findings more accessible to readers.
+
 
